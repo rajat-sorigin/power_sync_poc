@@ -1,0 +1,14 @@
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/opsqlite_autolinked_build/CMakeFiles/react_codegen_opsqlite.dir/opsqlite-generated.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/opsqlite_autolinked_build/CMakeFiles/react_codegen_opsqlite.dir/react/renderer/components/opsqlite/ComponentDescriptors.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/opsqlite_autolinked_build/CMakeFiles/react_codegen_opsqlite.dir/react/renderer/components/opsqlite/EventEmitters.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/opsqlite_autolinked_build/CMakeFiles/react_codegen_opsqlite.dir/react/renderer/components/opsqlite/Props.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/opsqlite_autolinked_build/CMakeFiles/react_codegen_opsqlite.dir/react/renderer/components/opsqlite/ShadowNodes.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/opsqlite_autolinked_build/CMakeFiles/react_codegen_opsqlite.dir/react/renderer/components/opsqlite/States.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/opsqlite_autolinked_build/CMakeFiles/react_codegen_opsqlite.dir/react/renderer/components/opsqlite/opsqliteJSI-generated.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/react_codegen_RNPowerSyncOpSqliteSpec.dir/RNPowerSyncOpSqliteSpec-generated.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/react_codegen_RNPowerSyncOpSqliteSpec.dir/react/renderer/components/RNPowerSyncOpSqliteSpec/ComponentDescriptors.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/react_codegen_RNPowerSyncOpSqliteSpec.dir/react/renderer/components/RNPowerSyncOpSqliteSpec/EventEmitters.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/react_codegen_RNPowerSyncOpSqliteSpec.dir/react/renderer/components/RNPowerSyncOpSqliteSpec/Props.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/react_codegen_RNPowerSyncOpSqliteSpec.dir/react/renderer/components/RNPowerSyncOpSqliteSpec/RNPowerSyncOpSqliteSpecJSI-generated.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/react_codegen_RNPowerSyncOpSqliteSpec.dir/react/renderer/components/RNPowerSyncOpSqliteSpec/ShadowNodes.cpp.o
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86_64/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/react_codegen_RNPowerSyncOpSqliteSpec.dir/react/renderer/components/RNPowerSyncOpSqliteSpec/States.cpp.o

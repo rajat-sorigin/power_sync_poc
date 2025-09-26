@@ -1,0 +1,12 @@
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/CMakeFiles/appmodules.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/CMakeFiles/edit_cache.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/CMakeFiles/rebuild_cache.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/opsqlite_autolinked_build/CMakeFiles/react_codegen_opsqlite.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/opsqlite_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/opsqlite_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/react_codegen_RNPowerSyncOpSqliteSpec.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/RNPowerSyncOpSqliteSpec_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/rajatsuthar/Desktop/MyApp/android/app/.cxx/Debug/uns4146a/x86/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
